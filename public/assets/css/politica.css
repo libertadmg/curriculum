@@ -1,0 +1,101 @@
+/* Perfil de política pública: edición editorial e institucional */
+:root {
+  --bg: #f3f0e9;
+  --bg-alt: #e9e4d9;
+  --surface: #fffdf8;
+  --ink: #17242b;
+  --ink-muted: #46545a;
+  --ink-soft: #69757a;
+  --primary: #173b43;
+  --primary-hover: #0f2b32;
+  --accent: #a34b35;
+  --accent-soft: #f1e2d9;
+  --border: #d4cec1;
+  --shadow-sm: 0 2px 8px rgba(23,36,43,.07);
+  --shadow-md: 0 16px 36px rgba(23,36,43,.12);
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --font-sans: 'Plus Jakarta Sans', Arial, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --container: 1180px;
+}
+body { background:var(--bg); }
+.site-header { background:rgba(243,240,233,.96); border-bottom:3px solid var(--primary); backdrop-filter:blur(12px); }
+.brand-monogram { border-radius:2px; background:var(--accent); }
+.brand-name { letter-spacing:.035em; text-transform:uppercase; font-size:.82rem; }
+.nav-links { gap:1.25rem; }
+.nav-links a { text-transform:uppercase; letter-spacing:.08em; font-size:.72rem; font-weight:700; }
+.nav-links .nav-cta { border-radius:2px; background:var(--accent); }
+.hero { position:relative; overflow:hidden; padding:6rem 0 5rem; background:linear-gradient(115deg,#173b43 0%,#214c50 62%,#a34b35 62%,#a34b35 100%); color:#fffdf8; }
+.hero::before { content:"POLÍTICA PÚBLICA  /  GESTIÓN INSTITUCIONAL  /  JUSTICIA SOCIAL"; display:block; width:min(100% - 2.5rem,var(--container)); margin:0 auto 2.2rem; color:#e8c9b9; font-size:.68rem; font-weight:700; letter-spacing:.2em; }
+.hero-grid { grid-template-columns:1.5fr .65fr; gap:4rem; }
+.hero .eyebrow { color:#e7b29c; }
+.hero h1 { color:#fffdf8; max-width:13ch; font-size:clamp(2.7rem,5vw,4.6rem); }
+.hero-subtitle { color:#f0d4c7; font-size:1.15rem; max-width:54ch; }
+.hero-lead { color:#e6e8e3; max-width:58ch; }
+.hero-meta { border-color:rgba(255,255,255,.25); color:#e6e8e3; }
+.hero-meta strong { color:#fff; }
+.portrait-frame { width:310px; border-radius:2px; padding:7px; background:#d8b09b; box-shadow:18px 18px 0 rgba(12,31,35,.28); }
+.portrait-frame img { border-radius:1px; filter:saturate(.78); }
+.btn { border-radius:2px; text-transform:uppercase; letter-spacing:.07em; font-size:.78rem; }
+.btn-primary { background:var(--accent); }
+.btn-primary:hover,.nav-links .nav-cta:hover { background:#843b2b; }
+.btn-outline { border-color:#e7b29c; color:#fffdf8; }
+.btn-outline:hover { background:rgba(255,255,255,.12); color:#fff; }
+.section { padding:5.2rem 0; }
+.section-alt { background:var(--bg-alt); }
+.section-kicker,.eyebrow { letter-spacing:.2em; }
+.section-kicker { color:var(--accent); }
+.section h2 { color:var(--primary); font-size:clamp(1.9rem,3.2vw,2.65rem); }
+.section-header { border-bottom:1px solid var(--border); padding-bottom:1.25rem; }
+.profile-layout { grid-template-columns:1fr 1fr; gap:3.5rem; }
+.profile-text p { color:#35464c; font-size:1.02rem; }
+.focus-grid { grid-template-columns:1fr 1fr; gap:0; border-top:2px solid var(--primary); border-left:1px solid var(--border); }
+.focus-card { border:0; border-right:1px solid var(--border); border-bottom:1px solid var(--border); border-radius:0; background:rgba(255,253,248,.75); box-shadow:none; padding:1.45rem; }
+.focus-card h3 { color:var(--primary); font-family:var(--font-serif); font-size:1.08rem; }
+.focus-card p { color:var(--ink-muted); }
+.filter-btn { border-radius:2px; text-transform:uppercase; letter-spacing:.06em; font-size:.72rem; }
+.filter-btn.is-active { background:var(--accent); border-color:var(--accent); }
+.timeline { gap:1.1rem; }
+.timeline::before { background:#c9bfb0; }
+.timeline-marker { border-radius:0; transform:rotate(45deg); border-color:var(--accent); }
+.timeline-card,.info-card,.intl-card,.skill-panel,.contact-form { border-radius:2px; box-shadow:var(--shadow-sm); background:var(--surface); }
+.timeline-card { border-left:4px solid var(--primary); }
+.timeline-org,.intl-inst { color:var(--accent); }
+.badge { border-radius:2px; text-transform:uppercase; letter-spacing:.08em; }
+.badge-publico { background:#dce8e5; color:#173b43; }
+.badge-academia { background:#eee5d9; color:#68442f; }
+.badge-osc { background:#e7e6d9; color:#4e5735; }
+.badge-privado { background:#f2e2d9; color:#843b2b; }
+.info-card-accent { border-left:4px solid var(--accent); }
+.tag,.pill { border-radius:2px; }
+.intl-card { border-top:3px solid var(--accent); background:var(--surface); }
+.skill-panel { border-top:3px solid var(--primary); }
+.check-list li::before { content:"—"; color:var(--accent); }
+.pill { background:#e4e9e4; color:var(--primary); }
+.pill-soft { background:#eee8dd; }
+.lang-bar { border-radius:0; }
+.lang-bar span { background:var(--accent); border-radius:0; }
+.contact-list li { border-radius:2px; background:#ece7dc; }
+.contact-form { border-top:4px solid var(--accent); }
+.form-group input,.form-group textarea { border-radius:2px; background:#fffdf8; }
+.site-footer { background:var(--primary); color:#e6e8e3; border:0; }
+.site-footer a { color:#f0c5b2; }
+@media (max-width:920px) {
+ .hero { background:linear-gradient(150deg,#173b43 0%,#214c50 76%,#a34b35 76%); }
+ .hero-grid { grid-template-columns:1fr; }
+ .hero-visual { order:-1; }
+ .portrait-frame { width:220px; }
+}
+@media (max-width:760px) {
+ .nav-links { background:var(--bg); }
+ .nav-links a { color:var(--ink); }
+ .focus-grid { grid-template-columns:1fr; }
+ .hero { padding:3.5rem 0; }
+ .hero::before { font-size:.56rem; line-height:1.8; }
+}
+@media print {
+ .hero { background:#fff!important; color:#17242b; }
+ .hero h1,.hero-subtitle,.hero-lead,.hero-meta,.hero-meta strong { color:#17242b!important; }
+}
